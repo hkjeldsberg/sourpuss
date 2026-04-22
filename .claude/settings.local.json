@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npm --workspace client run test)",
+      "Bash(node --test routes/oracle.test.js)",
+      "Bash(npm --workspace client run build)",
+      "Bash(pkill -f \"node.*vite\")",
+      "Bash(pkill -f \"node.*env-file-if-exists\")"
+    ]
+  }
+}

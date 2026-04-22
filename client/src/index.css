@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-twilight-bg: #1b1930;
+  --color-surface: #25223d;
+  --color-parchment: #ede3ce;
+  --color-flour-gold: #d9b26a;
+  --color-muted-lavender: #8a86a8;
+  --color-crust-amber: #c68e5a;
+  --color-dusty-rose: #c98b7a;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-twilight-bg);
+  color: var(--color-parchment);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+@keyframes oracle-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.oracle-reveal {
+  animation: oracle-reveal 600ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .oracle-reveal {
+    animation: none;
+  }
+}
